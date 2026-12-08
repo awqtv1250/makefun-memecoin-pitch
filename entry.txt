@@ -1,0 +1,1 @@
+SPAREKEY ($KEY): the spare key to the wallet whose password you already forgot — your fortune is definitely in there, and you will never, ever get it out.
